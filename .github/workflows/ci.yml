@@ -137,6 +137,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/kallepelliadithya13/tr_kadithya_el_batch3:latest
+            ghcr.io/kallepelliadithya13/tr_kadithya_el_batch3:${{ github.sha }}
 
